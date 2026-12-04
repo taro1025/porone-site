@@ -1,0 +1,8 @@
+# porone-site
+
+ピアノ練習アプリ「ポロネ」（`~/porone`）の公開ページ。https://porone.process-craft-ai.com/ （GitHub Pages・独自ドメイン。DNS は Route 53 の CNAME `porone` → `taro1025.github.io`）。
+
+- ページ: `/`・`/privacy/`・`/terms/`・`/support/`（日本語だけ。配信は日本だけ）。アプリの課金の画面が `/terms/` と `/privacy/` を開くので、パスを変えない。
+- 書き直すときは `pages.py`（本文）を直して `python3 build.py`。アイコンはアプリの `AppIcon.png` から作る。
+- App Store に並んだら `build.py` の `APP_ID` を入れて作り直す（トップに App Store のボタンと `apple-itunes-app` が入る）。
+- 値段・無料の範囲を変えたら、トップ・利用規約・サポートの文も直す（`Porone/Paywall/Store.swift` の `AccessPolicy`）。
